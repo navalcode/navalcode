@@ -30,7 +30,7 @@ A Kotlin/Compose trip catalogue with search, detail, favorites and local plannin
 
 **[PQLab](https://github.com/navalcode/android-post-quantum-security-lab) · Applied mobile security**
 
-A personal Android lab for ML-KEM, post-quantum signatures, measurement and cryptographic agility. Its OpenSSL fixture verifies classical and hybrid TLS on authenticated endpoints. The app includes a bilingual digital security checklist. [Research notes](https://github.com/navalcode/android-post-quantum-security-lab/blob/main/docs/RESEARCH.md).
+A personal mobile security lab with native Kotlin/Compose and Swift/SwiftUI clients, an OpenSSL backend and a common benchmark format. Android and iOS confirmed an ML-KEM-768 exchange with AES-GCM, verified each other’s ML-DSA-65 signatures and observed hybrid TLS. The lab includes a bilingual digital security checklist. [iOS source](https://github.com/navalcode/pqlab-ios) · [Technical case study](https://navalcode.github.io/pqlab.html).
 
 **[Bitácora](https://github.com/navalcode/bitacora-flutter) · Flutter**
 

@@ -28,6 +28,10 @@ Rumbo and Bitácora Flutter in the Android emulator; Bitácora SwiftUI in the iO
 
 A Kotlin/Compose trip catalogue with search, detail, favorites and local planning. Retrofit handles a simulated REST contract; Room keeps saved content available when a refresh fails. [Build, tests and emulator](https://github.com/navalcode/rumbo-android/actions/workflows/checks.yml).
 
+**[PQLab](https://github.com/navalcode/android-post-quantum-security-lab) · Applied mobile security**
+
+A personal Android lab for ML-KEM, post-quantum signatures, measurement and cryptographic agility. Its OpenSSL fixture verifies classical and hybrid TLS on authenticated endpoints. The app includes a bilingual digital security checklist. [Research notes](https://github.com/navalcode/android-post-quantum-security-lab/blob/main/docs/RESEARCH.md).
+
 **[Bitácora](https://github.com/navalcode/bitacora-flutter) · Flutter**
 
 A task app that confirms storage writes before updating the screen and ignores responses from superseded requests. Includes Android flavors and English/Spanish UI. [Flutter and Android checks](https://github.com/navalcode/bitacora-flutter/actions/workflows/checks.yml).
